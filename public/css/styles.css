@@ -195,6 +195,10 @@ img {
   display: none;
 }
 
+.menu__backdrop {
+  position: absolute;
+}
+
 .site-header--home {
   background: var(--ink);
   border-bottom-color: rgba(255, 255, 255, 0.12);
@@ -822,6 +826,11 @@ img {
   }
 
   .fa-bars {
+    color: #fff;
+    font-size: 24px;
+  }
+
+  .fa-x {
     color: #fff;
     font-size: 24px;
   }
