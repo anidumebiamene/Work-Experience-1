@@ -191,6 +191,10 @@ img {
   color: var(--orange-dark);
 }
 
+.btn__menu--container {
+  display: none;
+}
+
 .site-header--home {
   background: var(--ink);
   border-bottom-color: rgba(255, 255, 255, 0.12);
@@ -773,13 +777,6 @@ img {
     padding: 64px 0;
   }
 
-  .hero-image {
-    width: 75%;
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
-    border-radius: var(--radius);
-    display: block;
-  } 
 
   .feature-row {
     grid-template-columns: 1fr;
@@ -806,6 +803,27 @@ img {
 
   .nav-links {
     display: none;
+  }
+
+  /*
+
+  BUTTON MENU
+
+  */
+
+  button {
+   background-color: transparent;
+   border: none;
+   cursor: pointer;
+  }
+
+  .btn__menu--container {
+    display: block;
+  }
+
+  .fa-bars {
+    color: #fff;
+    font-size: 24px;
   }
 }
 
