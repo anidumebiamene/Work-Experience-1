@@ -756,6 +756,11 @@ img {
 }
 
 @media (max-width: 768px) {
+
+  .container {
+    overflow-x: hidden;
+  }
+  
   h1 {
     font-size: 40px;
   }
@@ -767,6 +772,14 @@ img {
   .section {
     padding: 64px 0;
   }
+
+  .hero-image {
+    width: 75%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: var(--radius);
+    display: block;
+  } 
 
   .feature-row {
     grid-template-columns: 1fr;
@@ -789,6 +802,10 @@ img {
 
   .footer-grid {
     grid-template-columns: 1fr 1fr;
+  }
+
+  .nav-links {
+    display: none;
   }
 }
 
