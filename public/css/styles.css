@@ -74,6 +74,10 @@ img {
   max-width: 100%;
 }
 
+ul {
+  list-style: none;
+}
+
 .container {
   max-width: 1200px;
   margin: 0 auto;
@@ -197,6 +201,38 @@ img {
 
 .menu__backdrop {
   position: absolute;
+  background-color: #fff;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.menu__links {
+  display: flex;
+  position: relative;
+  font-size: 20px;
+}
+
+.menu__list {
+  padding: 32px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.menu__link {
+  text-decoration: none;
+  color: #242424;
+}
+
+.btn__menu--close {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  padding: 8px;
 }
 
 .site-header--home {
@@ -831,7 +867,7 @@ img {
   }
 
   .fa-x {
-    color: #fff;
+    color: #242424;
     font-size: 24px;
   }
 }
