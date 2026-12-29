@@ -195,9 +195,10 @@ ul {
   color: var(--orange-dark);
 }
 
-.btn__menu--container {
+.btn__menu {
   display: none;
 }
+
 
 .menu__backdrop {
   position: absolute;
@@ -213,7 +214,6 @@ ul {
 }
 
 .menu--open .menu__backdrop {
- display: flex;
  visibility: visible;
  opacity: 1;
 }
@@ -899,7 +899,7 @@ width: 100%;
    cursor: pointer;
   }
 
-  .btn__menu--container {
+  .btn__menu {
     display: block;
   }
 
