@@ -949,12 +949,28 @@ width: 100%;
     justify-content: center;
   }
 
-  .footer-grid {
-    display: flex;
-    
+  .footer__header {
+    max-width: 640;
   }
 
-  /*
+  .footer-grid {
+    text-align: center;
+
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .footer-bottom {
+    text-align: center;
+  }
+  
+
+  
+  
 
   BUTTON MENU
 
@@ -968,11 +984,15 @@ width: 100%;
 
   .btn__menu {
     display: block;
+    color: #1f1a17;
+    background-color: transparent;
+    border: none;
   }
 
   .fa-bars {
     color: #fff;
     font-size: 24px;
+    background-color: #1f1a17;
   }
 
   .fa-x {
