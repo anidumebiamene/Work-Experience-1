@@ -279,7 +279,7 @@ width: 100%;
 
 .btn__menu--close {
   position: absolute;
-  right: 20px;
+  right: 34px;
   top: 20px;
   padding: 8px;
 }
@@ -852,10 +852,12 @@ width: 100%;
 
   .container {
     overflow-x: hidden;
+    max-width: 744px;
   }
   
   h1 {
-    font-size: 40px;
+    font-size: 36px;
+    max-width: 660px;
   }
 
   h2 {
@@ -894,12 +896,36 @@ width: 100%;
     display: none;
   }
 
+  .hero-inner {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+
+  .hero-text {
+    text-align: center;
+  }
+
+  .lead {
+    font-size: 16px;
+  }
+
+  .hero-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .eyebrow {
+    display: flex;
+    justify-content: center;
+  }
+
   /*
 
   BUTTON MENU
 
   */
-
+  
   button {
    background-color: transparent;
    border: none;
@@ -919,6 +945,12 @@ width: 100%;
     color: #242424;
     font-size: 24px;
   }
+
+  .menu__list {
+    gap: 64px;
+  }
+
+
 }
 
 @media (max-width: 480px) {
