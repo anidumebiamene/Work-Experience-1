@@ -1,4 +1,20 @@
 /* Calico Media marketing site */
+/* roboto-regular - latin */
+@font-face {
+  font-display: swap; 
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/roboto-v51-latin-regular.woff2') format('woff2'); 
+}
+/* roboto-700 - latin */
+@font-face {
+  font-display: swap; 
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/roboto-v51-latin-700.woff2') format('woff2');
+}
 
 :root {
   --ink: #1f1a17;
@@ -32,7 +48,7 @@ html {
 
 body {
   margin: 0;
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-family: 'Roboto', sans-serif;
   font-weight: 400;
   font-size: 17px;
   line-height: 1.6;
@@ -508,7 +524,7 @@ width: 100%;
 
 .playbook-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 28px;
 }
 
@@ -993,11 +1009,13 @@ width: 100%;
     color: #fff;
     font-size: 24px;
     background-color: #1f1a17;
+    cursor: pointer;
   }
 
   .fa-x {
     color: #242424;
     font-size: 24px;
+    cursor: pointer;
   }
 
   .menu__list {
